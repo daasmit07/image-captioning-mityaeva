@@ -1,0 +1,14 @@
+.venv/
+.venv-blip/
+data/
+data_recovery/
+dvc_remote/
+mlruns/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+hf_cache/
+*.sqlite-journal
+docs/blip_experiment/predictions_*.json
+docs/blip_experiment/*.tmp
