@@ -86,3 +86,15 @@ python -m venv .venv-blip
 ```
 
 Веса BLIP не включены в репозиторий. Первый запрос требует доступа к Hugging Face, если веса ещё не кешированы. В Docker используется CPU и том `caption-hf-cache`. Метрики трёх вариантов относятся к валидации, тестовые метрики в основном разделе — к первоначальной модели с Greedy Search.
+
+## Демонстрация работы приложения
+
+Сравнение трёх способов генерации текстового описания
+на одном изображении.
+
+| Greedy Search | Beam Search | BLIP |
+|---|---|---|
+| ![Greedy Search](docs/screenshots/greedy.png) | ![Beam Search](docs/screenshots/beam.png) | ![BLIP](docs/screenshots/blip.png) |
+
+На данном изображении наиболее точное описание
+сгенерировала модель BLIP.
